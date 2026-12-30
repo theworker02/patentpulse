@@ -10,7 +10,7 @@ Official weekly XML dumps are streamed, parsed in constant memory, cleaned, and 
 <p>
   <a href="https://github.com/theworker02/patentpulse/releases/latest"><img alt="GitHub release" src="https://img.shields.io/github/v/release/theworker02/patentpulse?sort=semver&label=release&color=4F46E5"></a>
   <a href="https://huggingface.co/datasets/theworker02/patentpulse"><img alt="Hugging Face dataset" src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-dataset-06B6D4"></a>
-  <a href="LICENSE"><img alt="License: Proprietary source-available" src="https://img.shields.io/badge/code%20license-Proprietary%20(source--available)-green"></a>
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/code%20license-MIT-green"></a>
   <a href="DATA_LICENSE.md"><img alt="Data license: other" src="https://img.shields.io/badge/data%20license-other-lightgrey"></a>
   <img alt="Python" src="https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white">
   <img alt="Records" src="https://img.shields.io/badge/records-5.93M-4F46E5">
@@ -284,7 +284,7 @@ inspection, and [docs/BUYER_QUICKSTART.md](docs/BUYER_QUICKSTART.md).
 
 Patent text and bibliographic records are retrieved from official public USPTO bulk products. The raw source material remains subject to the USPTO's terms and notices. PatentPulse stores source URLs and checksums in `data/manifest.json` to preserve provenance. This repository does not claim ownership of the underlying public records.
 
-The [LICENSE](LICENSE) (source-available proprietary evaluation terms) covers
+The [LICENSE](LICENSE) (MIT terms) covers
 PatentPulse source code and original documentation only. Commercial use and
 acquisition/IP transfer are described in [COMMERCIAL.md](COMMERCIAL.md) and
 [docs/acquisition/ASSET_SCHEDULE.md](docs/acquisition/ASSET_SCHEDULE.md).
@@ -320,7 +320,7 @@ PatentPulse follows the dataset-card conventions popularized by large Hugging Fa
 
 ## License
 
-**Source-available proprietary** — evaluation under [LICENSE](./LICENSE); commercial / production use via [COMMERCIAL.md](./COMMERCIAL.md). See [LICENSE_TRANSITION_NOTICE.md](./LICENSE_TRANSITION_NOTICE.md).
+**MIT** — commercial and production use are permitted under [LICENSE](./LICENSE). For optional agreements, see [COMMERCIAL.md](./COMMERCIAL.md). See [LICENSE_TRANSITION_NOTICE.md](./LICENSE_TRANSITION_NOTICE.md).
 
 ## Badges & release notes
 
