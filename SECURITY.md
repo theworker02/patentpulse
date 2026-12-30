@@ -2,7 +2,7 @@
 
 ## Supported versions
 
-Security fixes are applied to the current `main` branch and the latest Acquisition Release tag. Older historical open-source copies are not patched under the proprietary license.
+Security fixes are applied to the current `main` branch and the latest Acquisition Release tag. Older releases are outside this patch policy.
 
 ## Reporting a vulnerability
 
